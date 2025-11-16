@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda-Lumbangrejo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="header-logo">
+            <img src="logo desa.jpg" alt="logodesa">
+        </div>
+        <div class="header-title">
+            <a class="judul" href="Beranda.html">Desa Lumbangrejo</a>
+        </div>
+        <ul class="menu">
+            <li onclick=showsidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </div>
+
+    <nav>
+        <ul class="sidebar">
+             <li onclick=hidesidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="Beranda.html">Beranda</a></li>
+            <li><a href="Bentang.html">Bentang Alam</a></li>
+            <li><a href="SaranaPrasarana.html">Sarana & Prasarana</a></li>
+            <li><a href="Tentang.html">Tentang</a></li>
+        </ul>
+        <ul class="hide">
+            <li><a href="Beranda.html">Beranda</a></li>
+            <li><a href="Bentang.html">Bentang Alam</a></li>
+            <li><a href="SaranaPrasarana.html">Sarana & Prasarana</a></li>
+            <li><a href="Tentang.html">Tentang</a></li>
+        </ul>
+    </nav>
+
+    <div class="konten">
+        <h1>Beranda</h1>
+        <h3>- Deskripsi Desa Lumbangrejo</h3>
+
+        <p>Desa Lumbangrejo adalah desa yang terletak di kecamatan Prigen,
+            kabupaten Pasuruan, Jawa Timur. Desa ini berbatasan dengan 5 desa yaitu:
+            <ol>
+                <li><b>Utara</b>: Desa Sekarjoho dan Desa Sukoreno Kec. Prigen</li>
+                <li><b>Selatan</b>: Desa Pecalukan Kec. Prigen</li>
+                <li><b>Barat</b>: Desa Ketapanrame Kec. Prigen</li>
+                <li><b>Timur</b>: Kelurahan Prigen Kec. Prigen</li>
+            </ol>
+            <img src="peta.jpg" alt="peta">
+        </p>
+
+       <div class="tmbl">
+            <button type="submit" class="lanjut"><a href="https://maps.app.goo.gl/ZjeoePmiUPoNVQuX7">Map</a></button>
+        </div><br>
+
+
+        <h3>- Sejarah Nama Desa Lumbangrejo</h3>
+
+        <p>Nama desa Lumbangrejo diambil dari kata <i>Blumbangan.</i>
+            Blumbangan dalam bahasa Indonesia berarti kubangan air yang 
+            biasanya digunakan untuk mandi hewan ternak. <br><br>
+
+            Dikisahkan pada awalnya ada seorang pertapa tua yang bernama <b>Mbah Suradi.</b> Beliau adalah Orang pertama yang membabat alas, pada saat itu daerah Lumbangrejo masih berupa hutan belantara, dan beliau membuka lahan di hutan tersebut untuk dijadikan tempat tinggal, pada saat babat alas beliau menemukan sebuah blumbangan yang lumayan besar. Dan dari blumbangan tersebutlah maka mbah Suradi terinisiatif untuk memberi nama area yang sudah dibabat oleh beliau dengan nama blumbang, seiring dengan peradaban jaman, nama blumbang bergeser menjadi Lumbang. Dan setelah diakui pemerintah bahwa area tersebut memenuhi syarat sebagai sebuah desa, maka nama area Lumbang dipatenkan menjadi <i><b>LUMBANGREJO.</b></i></p>
+    </div>
+
+    <div class="footer">
+        <p>2025 Desa Lumbangrejo</p>
+    </div>
+
+    <script>
+        function showsidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hidesidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+</body>
+</html>

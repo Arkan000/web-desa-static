@@ -1,0 +1,290 @@
+*{
+    font-family:Helvetica;
+    box-sizing: border-box
+}
+
+body{
+    min-height: 100vh;
+    margin: 0;
+}
+
+.header{
+    display: flex;
+    background-color: #9EBC8A;
+    padding: 10px;
+    border: 1px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+
+.header-logo{
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.header-logo img{
+    width: 80px;
+}
+
+.header-title{
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.header-utama{
+    display: block;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.logo-utama img{
+    margin: auto;
+    width: 150px;
+}
+
+.title-utama{
+    margin: auto;
+}
+
+.judul{
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: darkslategrey;
+}
+
+nav{
+    position: sticky;
+    top: 5px;
+    background-color: darkolivegreen;
+    border: 1px;
+    border-radius: 5px;
+}
+
+nav ul{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    list-style-type: none;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+nav li{
+    height: 40px;
+}
+
+nav a{
+    height: 100%;
+    padding: 0px 10px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+nav a:hover{
+    color: #9EBC8A;
+}
+
+
+.menu{
+    margin-left: auto;
+    margin-top: 0;
+    padding: 0;
+    list-style-type: none;
+    display: none;
+    justify-content: flex-end;
+}
+
+.sidebar{
+    background-color: rgba(85, 107, 47, 0.700);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 200px;
+    z-index: 999;
+    box-shadow: -10px 0px 10px rgba(0, 0, 0, 0.2);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start; 
+}
+
+.sidebar li{
+    width: 100%;
+}
+
+.sidebar a{
+    width: 100%;
+}
+
+.sidebar a:hover{
+    background-color: #626F47;
+}
+
+/* Konten */
+
+.konten{
+    border: 1px solid #B1C29E;
+    border-radius: 5px;
+    max-width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.konten>h1{
+    text-align: center;
+    color: darkolivegreen;
+}
+
+.konten>p{
+    text-align: justify;
+}
+
+.konten-utama>p{
+    text-align: center;
+    font-size: 1.2em;
+}
+
+ol{
+    padding-left: 40px;
+}
+
+img{
+    width: 30%;
+    display: block;
+    margin: 0px auto;
+    border: 1px;
+    border-radius: 5px;
+}
+
+.bentang{
+    border: 1px solid;
+    width: 30%;
+}
+
+.sarkonten{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.sarsegmen{
+    width: 230px;
+    height: 200px;
+    margin: 20px;
+    padding: 10px;
+    background-color:#A5B68D;
+    border: 1px solid #6F826A;
+    border-radius: 10px;
+}
+
+.penulis{
+    border: 1px solid;
+    border-radius: 10px;
+}
+
+/* form */
+
+.form_group{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.form_group label{
+    font-size: 20px;
+    color: #626F47;
+    display: block;
+}
+
+.form_group input{
+    display: block;
+    margin-top: 10px;
+    width: 50%;
+}
+
+.form_group textarea{
+    display: block;
+    margin-top: 10px;
+    height: 100px;
+    width: 50%;
+}
+
+.kirim{
+    width: 100px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #537D5D;
+    border: 2px solid #537D5D;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+
+.kirim:hover{
+    background-color: #B6C4B6;
+}
+
+.kirim:active{
+    background-color: #537D5D;
+    border: 2px ;
+    border-radius: 50px;
+    color: white;
+}
+
+.lanjut{
+    width: 120px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #537D5D;
+    border: 2px solid #537D5D;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.lanjut>a{
+    text-decoration: none;
+    color: #537D5D;
+}
+
+.tmbl{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lanjut:hover{
+    background-color: #B6C4B6;
+    color: white;
+}
+
+
+.footer{
+    background-color: #626F47;
+    color: white;
+    height: 60px;
+    width: 100%;
+    padding: 5px;
+    margin-top: 50px;
+    text-align: center;
+    bottom: 0px;
+}
+/* mobile */
+
+@media only screen and (max-width:600px) {
+    .hide{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+}
